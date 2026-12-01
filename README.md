@@ -12,7 +12,7 @@ Build practical SOC skills step by step. I add a file here only after I have pra
 
 | File | Description |
 |------|-------------|
-| [Wireshark Filters](docs/wireshark-filters.md) | Display filters for web, DNS, SMB, RDP, SSH and host identification, with what to look for in each |
+| [Wireshark Filters](wireshark-filters.md) | Display filters for web, DNS, SMB, RDP, SSH and host identification, with what to look for in each |
 
 ## Coming soon
 
