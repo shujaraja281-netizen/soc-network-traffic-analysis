@@ -41,4 +41,4 @@ Spotted a mistake or know a better filter? Open an issue or a pull request. Corr
 ## Author
 
 **Shuja Hussain**, BS Computer Science, aspiring SOC Analyst.
-GitHub: [@shujaraja281-netizen](https://github.com/shujaraja281-netizen) | LinkedIn: [add your profile link]
+GitHub: [@shujaraja281-netizen](https://github.com/shujaraja281-netizen) | LinkedIn: [(https://www.linkedin.com/in/shuja-hussain-ba549a3b4)]
